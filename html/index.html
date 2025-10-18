@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Student Application Wizard</title>
+
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+ <link rel="stylesheet" href="../css/style.css">
+
+
+
+</head>
+<body>
+
+<div class="container py-4">
+  <div class="card shadow-sm" id="wizardCard">
+    <div class="card-body">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <h4 class="mb-0">Student Application</h4>
+        <small class="text-muted ">4-step
+            
+        </small>
+      </div>
+
+      <!-- Progress -->
+      <div class="progress mb-4 " style="height:12px;">
+        <div id="progressBar" class="progress-bar text-sm" role="progressbar" style="width:25%">Step 1 / 4</div>
+      </div>
+
+      <!-- FORM -->
+      <form id="appForm" novalidate>
+        <!-- STEP 1: Basic Info -->
+        <section class="form-step active" data-step="1">
+          <h5>Step 1 — Basic Information</h5>
+          <div class="row g-3 mt-2">
+            <div class="col-md-6">
+              <label class="form-label">Full Name <span class="text-danger">*</span></label>
+              <input type="text" class="form-control" id="fullName" name="fullName" required>
+              <div class="invalid-feedback">Please enter your full name.</div>
+            </div>
+            <div class="col-md-3">
+              <label class="form-label">Age <span class="text-danger">*</span></label>
+              <input type="number" class="form-control" id="age" name="age" min="1" required>
+              <div class="invalid-feedback">Enter valid age.</div>
+            </div>
+            <div class="col-md-3">
+              <label class="form-label">Gender</label>
+              <select class="form-select" id="gender">
+                <option value="">Select</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Email <span class="text-danger">*</span></label>
+              <input type="email" class="form-control" id="email" name="email" required>
+              <div class="invalid-feedback">Please enter a valid email.</div>
+            </div>
+             <div class="col-md-3">
+              <label class="form-label">Contact <span class="text-danger">*</span></label>
+              <input type="phone" class="form-control" id="contact" name="contact"  required>
+              <div class="invalid-feedback">Enter valid phone no.</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- STEP 2: Education -->
+        <section class="form-step" data-step="2">
+          <h5>Step 2 — Education</h5>
+          <div class="row g-3 mt-2">
+            <div class="col-md-4">
+                <label class="form-label" for="school">School/College University</label>
+              <input type="text" id="school" class="form-control" placeholder="School / College Name">
+            </div>
+            <div class="col-md-4">
+                 <label class="form-label" for="degree">Degree</label>
+              <input type="text" id="degree" class="form-control" placeholder="Degree / Course">
+            </div>
+            <div class="col-md-3">
+                <label class="form-label" for="year">Passing Year</label>
+              <input type="text" id="year" class="form-control" placeholder="Year">
+            </div>
+            <div class="col-md-1 py-2">
+              <button type="button" id="addEduBtn" class="btn btn-light border shadow-md mt-4 ">+</button>
+            </div>
+          </div>
+          <div id="eduSummary" class="mt-3"></div>
+          <button type="button" id="clearEduBtn" class="btn btn-outline-danger mt-2">Clear All</button>
+        </section>
+
+        <!-- STEP 3: Upload Files -->
+        <section class="form-step" data-step="3">
+          <h5>Step 3 — Upload Files</h5>
+          <div class="mb-3">
+            <label class="form-label">Photo</label>
+            <input type="file" class="form-control" id="photoInput" accept="image/*">
+            <img id="photoPreview" alt="">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Signature</label>
+            <input type="file" class="form-control" id="signInput" accept="image/*">
+            <img id="signPreview" alt="">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Supporting Document</label>
+            <input type="file" class="form-control" id="docInput" accept=".pdf,.doc,.docx">
+            <div id="docList" class="mt-2 text-muted"></div>
+          </div>
+        </section>
+
+        <!-- STEP 4: Preview & Submit -->
+        <section class="form-step" data-step="4">
+          <h5>Step 4 — Preview & Submit</h5>
+          <div id="previewCard" class="  mb-3 "></div>
+          <div class="form-check mb-3">
+            <input class="form-check-input" type="checkbox" id="ackCheck">
+            <label class="form-check-label" for="ackCheck">I confirm that all details are correct.</label>
+          </div>
+          <button type="button" class="btn btn-success" id="downloadPdfBtn">Download PDF</button>
+          <button type="submit" class="btn btn-primary" id="submitBtn">Submit</button>
+        </section>
+
+        <!-- Navigation Buttons -->
+        <div class="d-flex justify-content-between mt-4">
+          <button type="button" class="btn btn-secondary" id="prevBtn">Previous</button>
+          <button type="button" class="btn btn-primary" id="nextBtn">Next</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- JS Libraries -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<script src="../JS/script.js"></script>
+
+
+</body>
+</html>

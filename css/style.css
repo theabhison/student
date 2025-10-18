@@ -1,0 +1,171 @@
+/* Body */
+body {
+  background: #f7fafc;
+  font-family: "Poppins", sans-serif;
+  color: #6c757d;
+}
+
+/* Wizard Card */
+#wizardCard {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  padding: 2rem;
+}
+#wizardCard h4 {
+  color: #0b7285;
+  font-weight: 600;
+}
+
+/* Progress Bar */
+.progress {
+  height: 14px;
+  border-radius: 12px;
+  background: rgb(128.9270833333, 226.5625, 244.5729166667);
+}
+.progress .progress-bar {
+  transition: width 0.4s ease;
+  background: linear-gradient(90deg, #0b7285, rgb(5.15625, 53.4375, 62.34375));
+  font-size: 0.85rem;
+  color: #fff;
+  line-height: 14px;
+}
+
+/* Form Steps */
+.form-step {
+  display: none;
+  animation: fadeIn 0.5s ease-in-out;
+}
+.form-step.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* Inputs */
+input, select {
+  border-radius: 6px;
+  border: 1px solid rgb(152.4791666667, 231.875, 246.5208333333);
+  padding: 0.5rem 0.75rem;
+}
+input:focus, select:focus {
+  border-color: #0b7285;
+  box-shadow: 0 0 0 0.2rem rgba(11, 114, 133, 0.15);
+  outline: none;
+}
+
+/* Buttons */
+.btn {
+  border-radius: 6px;
+  font-weight: 500;
+  padding: 0.5rem 1.25rem;
+  transition: all 0.3s ease;
+}
+.btn-primary {
+  background: linear-gradient(45deg, #0b7285, rgb(5.15625, 53.4375, 62.34375));
+  border: none;
+  color: #fff;
+}
+.btn-primary:hover {
+  background: linear-gradient(45deg, rgb(7.1041666667, 73.625, 85.8958333333), rgb(1.2604166667, 13.0625, 15.2395833333));
+}
+.btn-success {
+  background: linear-gradient(45deg, #f59f00, rgb(168.5, 109.3530612245, 0));
+  border: none;
+  color: #fff;
+}
+.btn-success:hover {
+  background: linear-gradient(45deg, rgb(194, 125.9020408163, 0), rgb(117.5, 76.2551020408, 0));
+}
+.btn-outline-danger {
+  border-color: #ef4444;
+  color: #ef4444;
+}
+.btn-outline-danger:hover {
+  background: #ef4444;
+  color: #fff;
+}
+.btn-secondary {
+  background: rgb(105.375, 221.25, 242.625);
+  border: none;
+  color: #0b7285;
+}
+.btn-secondary:hover {
+  background: rgb(58.2708333333, 210.625, 238.7291666667);
+}
+
+/* File Preview */
+#photoPreview, #signPreview {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border: 1px solid rgb(152.4791666667, 231.875, 246.5208333333);
+  margin-top: 10px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+/* Education Summary */
+#eduSummary .edu-item {
+  padding: 0.4rem 0;
+  border-bottom: 1px dashed rgb(152.4791666667, 231.875, 246.5208333333);
+}
+
+/* Preview Card (Step 4) */
+#previewCard {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.08);
+  font-family: "Times New Roman", serif;
+}
+#previewCard h2 {
+  color: #0b7285;
+  font-weight: 600;
+  text-align: center;
+}
+#previewCard small {
+  display: block;
+  text-align: center;
+  color: #6c757d;
+}
+#previewCard table {
+  width: 100%;
+  margin-top: 0.5rem;
+}
+#previewCard table th {
+  width: 30%;
+  text-align: left;
+  color: #0b7285;
+}
+#previewCard table td {
+  color: #6c757d;
+}
+#previewCard table th, #previewCard table td {
+  padding: 0.5rem 0.75rem;
+}
+#previewCard img {
+  border-radius: 6px;
+  border: 1px solid rgb(152.4791666667, 231.875, 246.5208333333);
+}
+
+/* Responsiveness */
+@media (max-width: 576px) {
+  .form-step .row > div {
+    margin-bottom: 0.75rem;
+  }
+  #photoPreview, #signPreview {
+    width: 80px;
+    height: 80px;
+  }
+}
+
+/*# sourceMappingURL=style.css.map */
